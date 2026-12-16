@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: https:; media-src https:; font-src 'self'; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; base-uri 'none'; object-src 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nullmess | Development</title>
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<script src="assets/js/boot.js"></script>
+<main>
+<header class="masthead">
+<div class="identity"><img class="avatar" src="assets/img/avatar.png" alt="Nullmess"><div><h1>Nullmess</h1><p class="role">Full Stack Developer</p></div></div>
+<ul class="contacts"><li class="contact"><span class="icon i-github" aria-hidden="true"></span><span class="contact-label">GitHub</span><a href="https://github.com/nullmess" class="contact-link" target=_blank rel="noopener noreferrer">nullmess</a></li><li class="contact"><span class="icon i-kofi" aria-hidden="true"></span><span class="contact-label">Support</span><a href="https://ko-fi.com/macxzew" class="contact-link" target="_blank" rel="noopener noreferrer">ko-fi.com/macxzew</a></li></ul>
+</header>
+<div class="content">
+<nav class="tabs"><button type="button" class="tab active" data-tab="profile">Profile</button><button type="button" class="tab" data-tab="projects">Projects</button></nav>
+<article class="active" data-page="profile"><h2 class="page-title">Profile</h2><p class="lead">10+ years exploring computing, from network packets to running programs. I build my own tools, automate deployments and build security in.</p><h3 class="section-title">Tech stack</h3><h4 class="stack-title">Languages</h4><ul class="stack"><li><span class="icon i-c" aria-hidden="true"></span><span>C</span></li><li><span class="icon i-cpp" aria-hidden="true"></span><span>C++</span></li><li><span class="icon i-rust" aria-hidden="true"></span><span>Rust</span></li><li><span class="icon i-python" aria-hidden="true"></span><span>Python</span></li><li><span class="icon i-php" aria-hidden="true"></span><span>PHP</span></li><li><span class="icon i-js" aria-hidden="true"></span><span>JavaScript</span></li><li><span class="icon i-ts" aria-hidden="true"></span><span>TypeScript</span></li><li><span class="icon i-html" aria-hidden="true"></span><span>HTML</span></li><li><span class="icon i-css" aria-hidden="true"></span><span>CSS</span></li><li><span class="icon i-bash" aria-hidden="true"></span><span>Bash</span></li><li><span class="icon i-powershell" aria-hidden="true"></span><span>PowerShell</span></li></ul><h4 class="stack-title">Apps &amp; data</h4><ul class="stack"><li><span class="icon i-nodejs" aria-hidden="true"></span><span>Node.js</span></li><li><span class="icon i-electron" aria-hidden="true"></span><span>Electron</span></li><li><span class="icon i-code" aria-hidden="true"></span><span>REST API</span></li><li><span class="icon i-mysql" aria-hidden="true"></span><span>MySQL</span></li><li><span class="icon i-mariadb" aria-hidden="true"></span><span>MariaDB</span></li></ul><h4 class="stack-title">DevOps &amp; servers</h4><ul class="stack"><li><span class="icon i-linux" aria-hidden="true"></span><span>Linux</span></li><li><span class="icon i-git" aria-hidden="true"></span><span>Git</span></li><li><span class="icon i-gitlab" aria-hidden="true"></span><span>GitLab CI/CD</span></li><li><span class="icon i-jenkins" aria-hidden="true"></span><span>Jenkins</span></li><li><span class="icon i-docker" aria-hidden="true"></span><span>Docker</span></li><li><span class="icon i-terraform" aria-hidden="true"></span><span>Terraform</span></li><li><span class="icon i-ansible" aria-hidden="true"></span><span>Ansible</span></li><li><span class="icon i-nginx" aria-hidden="true"></span><span>NGINX</span></li><li><span class="icon i-apache" aria-hidden="true"></span><span>Apache</span></li></ul><h4 class="stack-title">Embedded</h4><ul class="stack"><li><span class="icon i-stm" aria-hidden="true"></span><span>STM32 / ARM</span></li><li><span class="icon i-dolphin" aria-hidden="true"></span><span>Flipper Zero</span></li></ul><h4 class="stack-title">LLM tooling</h4><ul class="stack"><li><span class="icon i-openai" aria-hidden="true"></span><span>OpenAI</span></li><li><span class="icon i-anthropic" aria-hidden="true"></span><span>Anthropic</span></li><li><span class="icon i-qwen" aria-hidden="true"></span><span>Qwen</span></li><li><span class="icon i-ollama" aria-hidden="true"></span><span>Ollama</span></li><li><span class="icon i-vllm" aria-hidden="true"></span><span>vLLM</span></li></ul></article>
+<article class="" data-page="projects"><h2 class="page-title">Projects</h2>
+<div class="lead"><input type="search" id="project-search" class="search" placeholder="Search a project…" aria-label="Search a project" autocomplete="off"></div><p id="project-empty" role="status" hidden>No result.</p><p id="repo-status" class="tag" role="status">Loading…</p>
+<div class="grid projects"><div id="featured-list" class="repo-grid"></div><div id="repo-list" class="repo-grid"></div></div>
+<noscript><p>This list needs JavaScript. <a href="https://github.com/nullmess">View on GitHub</a></p></noscript>
+</article>
+</div>
+</main>
+<dialog id="project-dialog" aria-labelledby="dialog-title">
+<header class="dialog-head">
+<div><h2 id="dialog-title" ></h2><p id="dialog-meta" class="tag"></p><p id="dialog-desc"></p></div>
+<a id="dialog-link" class="chip" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+<button type="button" id="dialog-close" class="chip" aria-label="Close">✕</button>
+</header>
+<div id="dialog-readme"></div>
+</dialog>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/readme.js"></script>
+<script src="assets/js/repos.js"></script>
+<script src="assets/js/search.js"></script>
+</body>
+</html>
