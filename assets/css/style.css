@@ -298,6 +298,38 @@ h1 {
     color: var(--accent);
 }
 
+.legal-link {
+    margin-top: 48px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    font: 400 12px var(--mono);
+}
+
+.legal-link a {
+    color: var(--muted);
+}
+
+.legal-link a:hover {
+    color: var(--accent);
+}
+
+/* Page legal notice, sans le panneau principal */
+.legal {
+    max-width: 760px;
+}
+
+.legal .content {
+    margin-top: 0;
+}
+
+.legal p {
+    margin-bottom: 12px;
+}
+
+.legal p a {
+    color: var(--accent);
+}
+
 /* Sans JS toutes les pages restent visibles */
 .js article {
     display: none;
@@ -330,18 +362,26 @@ h1 {
     display: flex;
     align-items: center;
     gap: 14px;
-    margin: 40px 0 18px;
-    font: 400 12px var(--mono);
-    color: var(--muted);
+    margin: 48px 0 20px;
+    font: 400 14px var(--mono);
+    color: var(--strong);
     text-transform: uppercase;
     letter-spacing: 0.12em;
+}
+
+.section-title::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    background: var(--accent);
 }
 
 .section-title::after {
     content: "";
     flex: 1;
     height: 1px;
-    background: var(--line);
+    background: color-mix(in srgb, var(--accent) 35%, var(--line));
 }
 
 .lead {
@@ -407,9 +447,9 @@ article > p.lead {
 /* Page profil */
 
 .stack-title {
-    margin: 18px 0 10px;
-    font: 400 11px var(--mono);
-    color: var(--muted);
+    margin: 28px 0 12px;
+    font: 400 12px var(--mono);
+    color: var(--text);
     text-transform: uppercase;
 }
 
