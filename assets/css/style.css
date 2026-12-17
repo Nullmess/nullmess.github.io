@@ -315,6 +315,7 @@ h1 {
 
 /* Page legal notice, sans le panneau principal */
 .legal {
+    display: block;
     max-width: 760px;
 }
 
